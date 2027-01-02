@@ -1,0 +1,67 @@
+{
+  "body": {
+    "experiment": "jepa_pong_surprise",
+    "law": "wave-49 P3 used a 3x mean-surprise bar and FAILED at 1.098",
+    "rows": [
+      {
+        "seed": 1,
+        "grid": 16,
+        "baseline_mean": 0.022815259787989817,
+        "baseline_max": 0.49318299474923505,
+        "flip_mean": 0.025335589672522474,
+        "flip_max": 0.5248410701751709,
+        "mean_ratio": 1.1104668501675088,
+        "max_ratio": 1.0641913362037814
+      },
+      {
+        "seed": 7,
+        "grid": 16,
+        "baseline_mean": 0.024992472655160625,
+        "baseline_max": 0.5618781959233077,
+        "flip_mean": 0.023283900947944858,
+        "flip_max": 0.5594963133335114,
+        "mean_ratio": 0.9316365479002346,
+        "max_ratio": 0.9957608559878671
+      },
+      {
+        "seed": 13,
+        "grid": 16,
+        "baseline_mean": 0.024170499630787635,
+        "baseline_max": 0.5137078671351724,
+        "flip_mean": 0.02177248362568207,
+        "flip_max": 0.44480884075164795,
+        "mean_ratio": 0.9007874871543389,
+        "max_ratio": 0.8658789736513905
+      },
+      {
+        "seed": 99,
+        "grid": 16,
+        "baseline_mean": 0.022266821370956914,
+        "baseline_max": 0.46132644492646924,
+        "flip_mean": 0.027083806240625563,
+        "flip_max": 0.6015888005495071,
+        "mean_ratio": 1.2163301528053547,
+        "max_ratio": 1.3040414378269476
+      },
+      {
+        "seed": 2133245488,
+        "grid": 16,
+        "baseline_mean": 0.02274545368168182,
+        "baseline_max": 0.4934588372707367,
+        "flip_mean": 0.024512958607374458,
+        "flip_max": 0.5704368352890015,
+        "mean_ratio": 1.0777080532412553,
+        "max_ratio": 1.155996796904117
+      }
+    ],
+    "mean_crosses_3x": 0,
+    "max_crosses_3x": 0,
+    "n": 5,
+    "verdict": {
+      "mean_detects": false,
+      "max_detects": false,
+      "concentration_beats_mean": false
+    }
+  },
+  "tip": "0ed6eb3127efae32b7a85044bb004e65d39f8b6047d5a0a66123f6dbae9366d8"
+}
